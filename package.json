@@ -1,19 +1,4 @@
 {
-<<<<<<< HEAD
-  "devDependencies": {
-    "autoprefixer": "^10.4.20",
-    "postcss": "^8.4.49",
-    "tailwindcss": "^3.4.17"
-  },
-  "dependencies": {
-    "body-parser": "^1.20.3",
-    "express": "^4.21.2",
-    "twilio": "^5.4.1",
-    "vite": "^6.0.6"
-  },
-  "scripts": {
-    "dev": "vite"
-=======
   "name": "react-vite-tailwind",
   "private": true,
   "version": "0.0.0",
@@ -41,6 +26,5 @@
     "typescript": "5.9.3",
     "vite": "7.3.7",
     "vite-plugin-singlefile": "2.3.0"
->>>>>>> fa2bfd6 (bdgs full project updated)
   }
 }
